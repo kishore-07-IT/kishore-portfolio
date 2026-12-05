@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kishore | Full Stack Developer</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Background Particle Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar glass">
+        <div class="logo">Kishore<span>.dev</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" aria-label="Toggle Theme">🌙</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="badge">Welcome to my portfolio</span>
+                <h1>Hi, I'm <span class="highlight">Kishore</span></h1>
+                <h2>I am a <span id="typewriter"></span><span class="cursor">|</span></h2>
+                <p>Crafting high-performance web applications and modern mobile experiences with precision.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn primary-btn">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn secondary-btn">Get In Touch</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="profile-ring">
+                    <img src="/static/profile.jpg" alt="Kishore - Full Stack Developer">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container glass">
+            <div class="about-text">
+                <p>I build clean, responsive, and user-friendly web applications. Passionate about turning complex problems into simple, scalable design solutions using modern web technologies and frameworks.</p>
+            </div>
+            
+            <div class="tech-stack">
+                <h3>Tech Stack & Tools</h3>
+                <div class="skills-grid">
+                    <div class="skill-chip"><i class="fa-brands fa-html5"></i> HTML5</div>
+                    <div class="skill-chip"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+                    <div class="skill-chip"><i class="fa-brands fa-js"></i> JavaScript</div>
+                    <div class="skill-chip"><i class="fa-brands fa-react"></i> React</div>
+                    <div class="skill-chip"><i class="fa-solid fa-mobile-screen"></i> Flutter</div>
+                    <div class="skill-chip"><i class="fa-brands fa-git-alt"></i> Git</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Featured Projects</h2>
+
+        <!-- Project Category Filters -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Dev</button>
+            <button class="filter-btn" data-filter="ai">AI / AgroTech</button>
+        </div>
+
+        <div class="project-grid">
+            
+            <!-- Project 1 -->
+            <div class="project-card glass" data-category="web" data-tilt>
+                <div class="project-header">
+                    <i class="fa-solid fa-globe project-icon"></i>
+                    
+                </div>
+                <h3>Stepworth Consultancy</h3>
+                <p>A production web platform built for Stepworth Consultancy helping students pursue medical studies (MBBS) abroad smoothly.</p>
+                <div class="project-tags">
+                    <span>Web Development</span>
+                    <span>Responsive Design</span>
+                </div>
+                <a href="https://www.stepworthconsultancy.in/" target="_blank" class="project-link">View Live Site →</a>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass" data-category="ai" data-tilt>
+                <div class="project-header">
+                    <i class="fa-solid fa-leaf project-icon"></i>
+                    
+                </div>
+                <h3>Nutrilink AI</h3>
+                <p>An agricultural tech solution designed to help farmers synthesize and produce organic manure locally using smart analysis.</p>
+                <div class="project-tags">
+                    <span>AgriTech</span>
+                    <span>AI Model</span>
+                </div>
+                
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card glass" data-category="web" data-tilt>
+                <div class="project-header">
+                    <i class="fa-solid fa-code project-icon"></i>
+                    
+                </div>
+                <h3>Hackathon Portal</h3>
+                <p>Designed and deployed an interactive portal for an inter-departmental hackathon event hosted at college.</p>
+                <div class="project-tags">
+                    <span>Frontend</span>
+                    <span>Event Web</span>
+                </div>
+                
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Get In Touch</h2>
+        
+        <div class="contact-wrapper">
+            <div class="contact-info-container">
+                <a href="mailto:kishore9e13@gmail.com" class="contact-card glass">
+                    <div class="contact-icon">✉️</div>
+                    <div>
+                        <h3>Email Me</h3>
+                        <p>kishore9e13@gmail.com</p>
+                    </div>
+                </a>
+
+                <a href="tel:+918610450069" class="contact-card glass">
+                    <div class="contact-icon">📞</div>
+                    <div>
+                        <h3>Call Me</h3>
+                        <p>+91 8610450069</p>
+                    </div>
+                </a>
+
+                <div class="contact-card glass">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Chennai, India</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="contact-form" class="glass">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn btn-full">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Kishore. Built with Passion & Precision.</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
